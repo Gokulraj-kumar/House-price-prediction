@@ -1,7 +1,9 @@
-California-house-price-prediction/
-│
-├── app.py
-├── frontend.py
-├── house_price_prediction.pkl
-├── requirements.txt
-└── README.md
+fastapi
+uvicorn
+numpy
+pandas
+scikit-learn
+joblib
+pydantic
+seaborn
+matplotlib
